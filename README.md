@@ -32,6 +32,6 @@ To organize and analyze employee information and present meaningful HR insights 
 
 - ## HR Dashboard Preview
 
-![HR Dashboard](HR-DASHBOARD1.PNG)
+![HR Dashboard](HR-DASHBOARD21.PNG)
 - Dashboard Screenshots
 - PivotTable Analysis
