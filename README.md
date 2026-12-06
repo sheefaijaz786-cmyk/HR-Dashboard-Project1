@@ -29,5 +29,9 @@ Developed an interactive HR Analytics Dashboard using Microsoft Excel to analyze
 ## Project Objective
 To organize and analyze employee information and present meaningful HR insights through an interactive Excel dashboa
 - Excel Dashboard Workbook
+
+- ## HR Dashboard Preview
+
+![HR Dashboard](HR-DASHBOARD1.PNG)
 - Dashboard Screenshots
 - PivotTable Analysis
